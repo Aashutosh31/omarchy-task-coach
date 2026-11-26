@@ -41,6 +41,13 @@ omarchy plugin remove aashutosh31.taskcoach
 
 Removing the plugin does not delete saved tasks.
 
+## Screenshots
+
+<div align="center">
+  <img src="screenshots/task-coach-panel.png" alt="Task Coach task panel in the Omarchy bar" width="49%">
+  <img src="screenshots/task-coach-reminder.png" alt="Persistent Task Coach reminder notification with Done, Not yet, and Later actions" width="49%">
+</div>
+
 ## How reminders work
 
 Due times and snoozes are stored as absolute wall-clock timestamps. The bar
